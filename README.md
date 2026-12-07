@@ -3,12 +3,6 @@ Metodologias Ágeis (Scrum e Kanban)
 Repositório sobre Scrum e Kanban, com aplicação prática real
 no projeto Motoboy Management System (Conecta Express).
 
-## Objetivo
-Consolidar conhecimento teórico em Scrum e Kanban, documentando conceitos, 
-comparações entre os dois frameworks e uma aplicação prática real no 
-projeto Motoboy Management System.
-
-
 ### Scrum
 - [Visão Geral](scrum/01-visao-geral.md)
 - [Pilares e Valores](scrum/02-pilares-e-valores.md)
