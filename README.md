@@ -8,7 +8,6 @@ Consolidar conhecimento teórico em Scrum e Kanban, documentando conceitos,
 comparações entre os dois frameworks e uma aplicação prática real no 
 projeto Motoboy Management System.
 
-## Estrutura
 
 ### Scrum
 - [Visão Geral](scrum/01-visao-geral.md)
